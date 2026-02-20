@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    background:
+        linear-gradient(rgba(10,20,30,0.9), rgba(10,20,30,0.9)),
+        url("fultzi-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f1f1f1;
+}
+nav {
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00b4d8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00b4d8;
+}
+
+
+/* CONTACT */
+.contact-section {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.contact-section h1 {
+    font-size: 50px;
+    color: #00b4d8;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    max-width: 450px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #ccc;
+}
+
+.contact-form button {
+    padding: 14px;
+    background-color: #00b4d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #0077b6;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

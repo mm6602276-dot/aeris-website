@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND – IDENTICAL TO PRODUKTI */
+body {
+    background: 
+        linear-gradient(rgba(10, 20, 30, 0.85), rgba(10, 20, 30, 0.85)),
+        url("fultzi-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #f1f1f1;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00b4d8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00b4d8;
+}
+
+/* HERO */
+.hero-home {
+    text-align: center;
+    padding: 140px 20px 80px 20px;
+}
+
+.hero-home h1 {
+    font-size: 60px;
+    color: #00b4d8;
+    margin-bottom: 15px;
+}
+
+.hero-home h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-home p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background-color: #00b4d8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0077b6;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 10%;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    background-color: rgba(0,0,0,0.6);
+    padding: 30px;
+    width: 260px;
+    text-align: center;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+.feature-box h3 {
+    color: #00b4d8;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
